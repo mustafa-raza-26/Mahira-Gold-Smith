@@ -1,0 +1,6 @@
+.env.example
+node_modules
+dist
+build
+./src/firebase.js
+./src/config.js
