@@ -81,7 +81,7 @@ export default function Home() {
           <h1>
             We don't sell gold.
             <br />
-            <span>We give you trust you can verify.</span>
+            <span>We give you trust</span>
           </h1>
           <p className="hero-sub">Every piece is tested, weighed in front of you, and backed by a written receipt.</p>
           <div className="row">
@@ -153,7 +153,23 @@ export default function Home() {
         </div>
       </section>
 
-      <footer>© {new Date().getFullYear()} {SHOP.name}</footer>
+      <footer className="py-6 text-center text-sm text-gray-500 border-t border-gray-200">
+        <p>
+          &copy; {new Date().getFullYear()} <span className="font-semibold text-gray-800">{SHOP.name}</span>. All rights reserved.
+          <span className="mx-2"> &bull;</span>
+          Developed by{" "}
+          <a
+            href="https://mustafa-raza-portfolio.netlify.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium text-blue-600 hover:underline"
+          >
+            Mustafa Raza
+          </a>
+        </p>
+      </footer>
+
+
       <a className="wa-float" href={wa("Assalam o Alaikum")} target="_blank" rel="noreferrer" aria-label="Chat on WhatsApp"><FaWhatsapp /></a>
     </>
   );
