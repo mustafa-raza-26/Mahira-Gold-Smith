@@ -1,6 +1,11 @@
-.env.example
-node_modules
+node_module
+
 dist
-build
+
+.env.example
+
+./src/Admin.jsx
+
 ./src/firebase.js
-./src/config.js
+
+build
