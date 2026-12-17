@@ -9,3 +9,4 @@ dist
 ./src/firebase.js
 
 buildnode_modules/
+node_modules/
