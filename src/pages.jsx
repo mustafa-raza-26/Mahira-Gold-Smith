@@ -29,7 +29,7 @@ function Hero() {
             </div>
           </div>
           <div className="col-lg-5 order-1 order-lg-2 text-center">
-            <img src="src\assets\ayesha_gold_smith_hero_logo.png" alt="Ayesha Gold Smith logo" className="hero-logo" />
+            <img src=".src/assets/ayesha_gold_smith_hero_logo.png" alt="Ayesha Gold Smith logo" className="hero-logo" />
           </div>
         </div>
       </div>
