@@ -8,4 +8,4 @@ dist
 
 ./src/firebase.js
 
-build
+buildnode_modules/
