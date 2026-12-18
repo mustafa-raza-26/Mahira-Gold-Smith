@@ -1,6 +1,4 @@
 node_modules/
 dist/
 build/
-.env.example
-src/Admin.jsx
-src/firebase.js
+.env
